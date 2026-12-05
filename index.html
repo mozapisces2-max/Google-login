@@ -1,0 +1,144 @@
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.logo {
+  font-size: 48px;
+  font-weight: bold;
+  margin-bottom: 15px;
+  letter-spacing: -4px;
+  background: linear-gradient(
+    90deg,
+    #4285F4 0%,
+    #34A853 30%,
+    #FBBC05 65%,
+    #EA4335 100%
+  );
+  background-clip: text;
+  -webkit-background-clip: text;
+  color: transparent;
+}
+
+h1 {
+  font-size: 25px;
+  color: #202124;
+  font-weight: 600;
+  margin-bottom: 12px;
+}
+
+.description {
+  font-size: 14px;
+  color: #70757a;
+  line-height: 1.7;
+  margin-bottom: 30px;
+}
+
+#googleButton {
+  display: flex;
+  justify-content: center;
+  min-height: 45px;
+  margin-bottom: 22px;
+}
+
+#status {
+  font-size: 12px;
+  color: #70757a;
+  min-height: 20px;
+  line-height: 1.5;
+  margin-bottom: 12px;
+}
+
+.profile {
+  display: none;
+  margin-top: 20px;
+  padding: 20px;
+  background: #f7f9fc;
+  border-radius: 15px;
+  animation: appear .5s ease;
+}
+
+.profile.show {
+  display: block;
+}
+
+.profile h3 {
+  font-size: 17px;
+  color: #202124;
+  margin-bottom: 8px;
+}
+
+.profile p {
+  font-size: 13px;
+  color: #70757a;
+  overflow-wrap: anywhere;
+}
+
+.reset {
+  margin-top: 18px;
+  border: none;
+  background: #202124;
+  color: white;
+  padding: 11px 22px;
+  border-radius: 25px;
+  font-size: 13px;
+  cursor: pointer;
+}
+
+.footer {
+  margin-top: 30px;
+  font-size: 11px;
+  color: #9aa0a6;
+}
+
+@media(max-width:360px) {
+  .container {
+    padding: 30px 15px;
+  }
+
+  h1 {
+    font-size: 22px;
+  }
+}
+</style>
+</head>
+
+<body>
+
+<main class="container">
+
+  <div class="logo">Google</div>
+
+  <h1>Selamat Datang</h1>
+
+  <p class="description">
+    Gunakan akun Google untuk melanjutkan
+    ke aplikasi dengan aman dan mudah.
+  </p>
+
+  <div id="googleButton"></div>
+
+  <div id="status">
+    Menghubungkan layanan Google...
+  </div>
+
+  <section class="profile" id="profile">
+    <h3>Login berhasil diterima</h3>
+
+    <p id="userName"></p>
+    <p id="userEmail"></p>
+
+    <button class="reset" onclick="resetLogin()">
+      Kembali
+    </button>
+  </section>
+
+  <div class="footer">
+    Secure Google Sign-In
+  </div>
+
+</main>
+
+</body>
+</html>
